@@ -1,0 +1,13 @@
+* npm install -g cordova ionic
+* ionic start myApp tabs
+* cd myApp
+
+    ||    android                     ||              ios              
+
+   |ionic platform add android       |         ionic platform add ios  
+   |ionic build android              |          ionic build ios        
+   |ionic emulate android            |          ionic emulate ios      
+
+*  安装android会有点麻烦，后面的文档会详细介绍如何安装android 开发环境和模拟器
+*  调试的时候直接打开www目录下面的index.html ， 使用webstorm 打开www目录，直接用浏览器预览就可以了。
+* 没有webstorm可以使用npm server 
